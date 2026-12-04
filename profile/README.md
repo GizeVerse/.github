@@ -8,7 +8,7 @@ GizeVerse is a home for playful companions: characters with their own behaviour 
 
 | Project | What it is | Status |
 |---|---|---|
-| [**GizeCat**](https://github.com/GizeVerse/GizeCat) | One animated, persistent cat that lives on your desktop: it wanders, naps, climbs windows, hunts your cursor, and can be petted, picked up and thrown, all without blocking your clicks. | Windows 10/11; web host; macOS and Linux foundations ([platform matrix](https://github.com/GizeVerse/GizeCat/blob/main/docs/gizeverse/capability-matrix.md)) |
+| [**GizeMate**](https://github.com/GizeVerse/GizeMate) | Eight companions, one at a time, that live on your screen: a cat, monkey, fox, rabbit, ghost, slime, alien and robot, each with its own way of moving. They wander, rest, climb windows and play, and can be petted, picked up and thrown, all without blocking your clicks. | **1.7.0** for Windows 10/11 (unsigned installers) and Android ([release](https://github.com/GizeVerse/GizeMate/releases/tag/v1.7.0)); web host; macOS and Linux foundations ([platform matrix](https://github.com/GizeVerse/GizeMate/blob/main/docs/gizeverse/capability-matrix.md)) |
 
 ## How we build
 
